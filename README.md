@@ -51,6 +51,3 @@ The quiz is organised around these eight domains:
 
 Found an error, have a suggestion, or want to improve the materials? Please open an issue or submit a pull request. Contributions that make these resources clearer and more useful to other learners are welcome.
 
-## License
-
-No license has been added yet. Unless a license is added, the files are shared for reference but are not granted broad reuse, modification, or redistribution permissions by default. Please contact the repository owner before redistributing the materials.
