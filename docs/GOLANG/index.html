@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Loading Go Mastery Lab</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #0b1220; color: #e8eef8; }
+    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 15% 0%, #1d3555 0, transparent 38%), #0b1220; }
+    main { max-width: 560px; border: 1px solid #2a3b55; border-radius: 18px; padding: 28px; background: #142033; }
+    p { color: #b7c4d8; line-height: 1.65; }
+    a { color: #a7d1ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Go Mastery Lab</h1>
+    <p id="loading" role="status">Loading the interactive quiz…</p>
+    <noscript><p>This interactive learning app requires JavaScript. Enable JavaScript and reload this page.</p></noscript>
+    <p><a href="https://github.com/owoeye-babatunde/NVIDIA-cert-prep/tree/main/GOLANG">View the Go study folder on GitHub</a></p>
+  </main>
+  <script>
+    (async () => {
+      const status = document.getElementById("loading");
+      try {
+        if (typeof DecompressionStream === "undefined") {
+          throw new Error("This browser does not support built-in gzip decompression.");
+        }
+        const files = Array.from({ length: 12 }, (_, i) =>
+          "./parts/part" + String(i + 1).padStart(2, "0") + ".b64"
+        );
+        const pieces = await Promise.all(files.map(async (path) => {
+          const response = await fetch(path);
+          if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ").");
+          return (await response.text()).trim();
+        }));
+        const base64 = pieces.join("");
+        const binary = atob(base64);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+        const compressed = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+        const quizHtml = await new Response(compressed).text();
+        if (!quizHtml.includes("<html") || !quizHtml.includes("</html>")) {
+          throw new Error("The downloaded quiz data was incomplete.");
+        }
+        document.open();
+        document.write(quizHtml);
+        document.close();
+      } catch (error) {
+        status.textContent = "The quiz could not be loaded: " + error.message;
+        const detail = document.createElement("p");
+        detail.textContent = "Please try a modern browser with JavaScript and gzip decompression support, then reload this page.";
+        status.after(detail);
+      }
+    })();
+  </script>
+</body>
+</html>
