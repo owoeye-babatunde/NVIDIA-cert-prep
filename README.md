@@ -6,20 +6,20 @@ This repository is a personal, community-oriented collection. The first resource
 
 ## Publish the quiz with GitHub Pages
 
-The site files are prepared in the `docs/` folder. To publish them:
+The website is prepared in the `docs/` folder and deployed through the GitHub Actions workflow.
 
-1. Open the repository's **Settings** tab.
-2. Select **Pages** under **Code and automation**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select branch **main** and folder **/docs**, then click **Save**.
+To start the first deployment:
 
-GitHub Pages will use `docs/index.html` as the home page. The quiz and PDF will be available from that site.
+1. Open the repository's **Actions** tab.
+2. Select **Deploy NCA-AMAD to GitHub Pages**.
+3. Click **Run workflow**, select the `main` branch, and run it.
+4. When the workflow completes successfully, open the published site:
 
-The expected project-site address is:
+   `https://owoeye-babatunde.github.io/NVIDIA-cert-prep/`
 
-`https://owoeye-babatunde.github.io/NVIDIA-cert-prep/`
+The workflow is also configured to deploy future changes to `docs/` when they are pushed to `main`.
 
-GitHub Pages requires a plan that supports publishing from private repositories. Although the source repository can remain private, the published site is public on the internet. Do not publish sensitive files in the `docs/` folder.
+The repository is public and the published website is publicly accessible. Do not place private or sensitive files in the `docs/` folder.
 
 ## NCA-AMAD preparation pack
 
