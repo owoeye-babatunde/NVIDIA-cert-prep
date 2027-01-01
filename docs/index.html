@@ -3,55 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Free independent study guide and 400-question interactive practice quiz for the NVIDIA Certified Associate: AI Model and Application Development exam.">
+  <meta name="description" content="Independent study resources for NVIDIA NCA-AMAD certification preparation and Go language mastery.">
   <meta name="theme-color" content="#101827">
-  <title>NCA-AMAD Certification Prep</title>
+  <title>Developer Study Lab</title>
   <style>
     :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0b1220; color: #e8eef8; }
     * { box-sizing: border-box; }
     body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 15% 0%, #1d3555 0, transparent 38%), #0b1220; }
-    main { width: min(880px, calc(100% - 32px)); margin: 0 auto; padding: 72px 0 56px; }
+    main { width: min(980px, calc(100% - 32px)); margin: 0 auto; padding: 72px 0 56px; }
     .eyebrow { color: #8db8e8; text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; font-weight: 700; }
-    h1 { max-width: 700px; font-size: clamp(2.3rem, 6vw, 4.25rem); line-height: 1.05; margin: 18px 0; letter-spacing: -.045em; }
-    .lead { color: #b7c4d8; max-width: 670px; font-size: 1.08rem; line-height: 1.7; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 38px 0 28px; }
-    .card { background: rgba(20, 32, 51, .9); border: 1px solid #2a3b55; border-radius: 18px; padding: 24px; }
-    .tag { display: inline-block; font-size: .73rem; color: #9cc7f5; border: 1px solid #35577f; border-radius: 999px; padding: 5px 10px; }
+    h1 { max-width: 780px; font-size: clamp(2.3rem, 6vw, 4.25rem); line-height: 1.05; margin: 18px 0; letter-spacing: -.045em; }
+    .lead { color: #b7c4d8; max-width: 740px; font-size: 1.08rem; line-height: 1.7; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; margin: 38px 0 28px; }
+    .card { background: rgba(20, 32, 51, .9); border: 1px solid #2a3b55; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; }
+    .tag { display: inline-block; align-self: flex-start; font-size: .73rem; color: #9cc7f5; border: 1px solid #35577f; border-radius: 999px; padding: 5px 10px; }
     h2 { font-size: 1.25rem; margin: 16px 0 10px; }
-    .card p { color: #aebbd0; line-height: 1.6; min-height: 74px; }
-    a.button { display: inline-block; margin-top: 6px; padding: 12px 17px; border-radius: 10px; background: #c6e3ff; color: #10243a; font-weight: 750; text-decoration: none; }
+    .card p { color: #aebbd0; line-height: 1.6; flex: 1; min-height: 74px; }
+    a.button { display: inline-block; margin-top: 10px; padding: 12px 17px; border-radius: 10px; background: #c6e3ff; color: #10243a; font-weight: 750; text-decoration: none; align-self: flex-start; }
     a.button.secondary { background: transparent; border: 1px solid #547394; color: #d9eaff; }
-    .domains { color: #b7c4d8; line-height: 1.8; }
     .note { margin-top: 34px; border-top: 1px solid #26364c; padding-top: 20px; color: #8fa0b8; font-size: .88rem; line-height: 1.6; }
     .note a { color: #a7d1ff; }
   </style>
 </head>
 <body>
   <main>
-    <div class="eyebrow">Independent certification study resources</div>
-    <h1>NVIDIA NCA-AMAD<br>Certification Prep</h1>
-    <p class="lead">Prepare for the NVIDIA Certified Associate: AI Model and Application Development exam with a concise study guide and an interactive quiz covering all eight exam domains.</p>
+    <div class="eyebrow">Independent learning resources</div>
+    <h1>Developer Study Lab</h1>
+    <p class="lead">A growing collection of structured study materials and interactive practice tools for AI engineering, software development, and professional certifications.</p>
 
     <section class="cards" aria-label="Study resources">
       <article class="card">
-        <span class="tag">400 practice questions</span>
-        <h2>Interactive practice quiz</h2>
-        <p>Test your understanding with 50 questions per domain. Use Practice Mode for explanations or Exam Mode to challenge yourself.</p>
-        <a class="button" href="./NCA_AMAD_400_Question_Interactive_Quiz.html">Start the quiz</a>
+        <span class="tag">NVIDIA · 400 questions · 8 domains</span>
+        <h2>NCA-AMAD Certification Prep</h2>
+        <p>Prepare for the NVIDIA Certified Associate: AI Model and Application Development exam with an interactive quiz and a concise study guide.</p>
+        <a class="button" href="./NCA_AMAD_400_Question_Interactive_Quiz.html">Open NCA-AMAD quiz</a>
+        <a class="button secondary" href="./NCA_AMAD_24_Hour_Study_Guide.pdf">Open study guide (PDF)</a>
       </article>
+
       <article class="card">
-        <span class="tag">8 exam domains</span>
-        <h2>PDF study guide</h2>
-        <p>Review the key concepts and NVIDIA technologies across Agentic AI, inference, fine-tuning, data processing, Physical AI, and more.</p>
-        <a class="button secondary" href="./NCA_AMAD_24_Hour_Study_Guide.pdf">Open the study guide</a>
+        <span class="tag">Go · 500 questions · 10 tracks</span>
+        <h2>Go Mastery Lab</h2>
+        <p>Build expert-level Go reading and reasoning skills through realistic code traces and multi-file backend scenarios covering concurrency, APIs, SQL, testing, runtime behaviour, and production design.</p>
+        <a class="button" href="./GOLANG/">Start Go Mastery Lab</a>
+        <a class="button secondary" href="https://github.com/owoeye-babatunde/NVIDIA-cert-prep/tree/main/GOLANG">View Go study folder</a>
       </article>
     </section>
 
-    <h2>What you'll study</h2>
-    <div class="domains">Agentic AI · Data Processing and Data Flywheel · Inference Concepts · Model Customization and Fine-Tuning · Models and Model Types · NVIDIA AI Enterprise and Blueprints · Physical AI · Sizing and Configuration</div>
-
     <div class="note">
-      These are independently created learning resources, not official NVIDIA training materials or exam questions. Always check NVIDIA's current exam objectives and documentation. The resources are shared to support learning and do not guarantee a certification result.
+      These are independently created learning resources, not official NVIDIA or Go certification materials. Always verify exam objectives, language behaviour, and technology details against current primary documentation. These resources support learning and do not guarantee a certification result.
       <br><br>
       <a href="https://github.com/owoeye-babatunde/NVIDIA-cert-prep">View the source repository on GitHub</a>
     </div>
