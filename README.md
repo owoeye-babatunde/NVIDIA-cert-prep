@@ -1,70 +1,50 @@
-# NVIDIA Certification Preparation
+# Developer Study Resources
 
-A collection of study resources created to help learners prepare for NVIDIA certifications through structured revision and practice.
+A collection of independently created study resources designed to help learners prepare for technical certifications and build practical software engineering skills.
 
-This repository is a personal, community-oriented collection. The first resource set covers the **NVIDIA Certified Associate: AI Model and Application Development (NCA-AMAD)** exam.
+## GitHub Pages
 
-## Publish the quiz with GitHub Pages
+The site is published from the `docs/` folder on the `main` branch.
 
-The site is ready in the `docs/` folder. To publish it:
+- **Landing page:** https://owoeye-babatunde.github.io/NVIDIA-cert-prep/
+- **Go Mastery Lab:** https://owoeye-babatunde.github.io/NVIDIA-cert-prep/GOLANG/
 
-1. Open [Repository Pages Settings](https://github.com/owoeye-babatunde/NVIDIA-cert-prep/settings/pages).
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select branch **main** and folder **/docs**.
-4. Click **Save**.
-
-GitHub Pages will publish `docs/index.html` as the home page, with links to the interactive quiz and PDF study guide. Future changes pushed to `docs/` on `main` will be published automatically.
-
-The expected project-site address is:
-
-`https://owoeye-babatunde.github.io/NVIDIA-cert-prep/`
-
-The repository and website are public. Do not place private or sensitive files in `docs/`.
+To manage the site, open [Repository Pages Settings](https://github.com/owoeye-babatunde/NVIDIA-cert-prep/settings/pages). Under **Build and deployment**, use **Deploy from a branch**, select `main`, and choose `/docs`.
 
 ## NCA-AMAD preparation pack
 
-The materials in [`NCA-AMAD/`](./NCA-AMAD/) were created during my own preparation for the certification. I used AI as a study aid to help organise the topics into a concise guide and generate a large set of practice questions.
-
-### What's included
+The materials in [`NCA-AMAD/`](./NCA-AMAD/) were created during my preparation for the NVIDIA Certified Associate: AI Model and Application Development exam.
 
 | Resource | Description |
 | --- | --- |
 | [Study guide (PDF)](./NCA-AMAD/NCA_AMAD_24_Hour_Study_Guide.pdf) | A concise review guide covering the eight exam domains. |
-| [Interactive quiz (HTML)](./NCA-AMAD/NCA_AMAD_400_Question_Interactive_Quiz.html) | 400 practice questions, with 50 questions for each domain. |
+| [Interactive quiz (HTML)](./NCA-AMAD/NCA_AMAD_400_Question_Interactive_Quiz.html) | 400 original practice questions, with 50 questions per domain. |
 
-### Using the resources
+## Go Mastery Lab
 
-1. Open and read the PDF study guide. Use it to get an overview of the exam topics.
-2. Download the HTML quiz file to your computer.
-3. Open the HTML file in a modern web browser. It runs locally; no installation or Python environment is required.
-4. Start in **Practice Mode** to work through questions and review your understanding.
-5. Use **Exam Mode** to attempt a more exam-like session.
-6. Review missed questions and revisit the related topics in the guide.
+The materials in [`GOLANG/`](./GOLANG/) focus on practical Go proficiency through code-reading, program tracing, and realistic backend application scenarios.
 
-The quiz is organised around these eight domains:
+| Resource | Description |
+| --- | --- |
+| [Interactive Go quiz](https://owoeye-babatunde.github.io/NVIDIA-cert-prep/GOLANG/) | 500 medium-to-hard questions across ten mastery tracks. |
+| [Go study folder](./GOLANG/) | Study notes and local usage instructions. |
 
-1. Agentic AI
-2. Data Processing and Data Flywheel
-3. Inference Concepts
-4. Model Customization and Fine-Tuning
-5. Models and Model Types
-6. NVIDIA AI Enterprise and Blueprint Overview
-7. Physical AI
-8. Sizing and Configuration
+The ten tracks cover core language semantics; types, methods, interfaces and generics; concurrency and synchronization; errors and resource lifecycle; the standard library; HTTP services and API engineering; SQL and persistence; testing and the Go toolchain; performance and runtime; and production architecture, security and reliability.
+
+The Go quiz emphasizes reading real programs, tracing multi-file flows, predicting compile-time and runtime behaviour, and reasoning about backend business logic. It runs as a static HTML application without a backend.
 
 ## Important notes
 
-- These are independently created study and practice materials, **not official NVIDIA learning materials or exam questions**.
-- The questions are original practice questions. They are not copied from, endorsed by, or guaranteed to match the live certification exam.
-- Exam objectives, product names, features, and weightings can change. Always compare this material with the latest official NVIDIA certification page and exam guide before your exam.
-- Passing an exam depends on your preparation and understanding; using these resources does not guarantee a pass.
+- These are independently created learning resources, **not official NVIDIA training materials or exam questions** and not an official Go certification or assessment.
+- Exam objectives, product names, language features, and technology details can change. Always verify current information against the relevant primary documentation.
+- Using these resources does not guarantee a certification result or any particular level of proficiency.
 
-## Official NVIDIA resources
+## Official resources
 
 - [NVIDIA Certifications](https://www.nvidia.com/en-us/learn/certification/)
 - [NVIDIA Training](https://www.nvidia.com/en-us/training/)
+- [Go Documentation](https://go.dev/doc/)
 
 ## Contributions and feedback
 
-Found an error, have a suggestion, or want to improve the materials? Please open an issue or submit a pull request. Contributions that make these resources clearer and more useful to other learners are welcome.
-
+Found an error, have a suggestion, or want to improve the materials? Please open an issue or submit a pull request.
