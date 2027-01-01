@@ -6,20 +6,20 @@ This repository is a personal, community-oriented collection. The first resource
 
 ## Publish the quiz with GitHub Pages
 
-The website is prepared in the `docs/` folder and deployed through the GitHub Actions workflow.
+The site is ready in the `docs/` folder. To publish it:
 
-To start the first deployment:
+1. Open [Repository Pages Settings](https://github.com/owoeye-babatunde/NVIDIA-cert-prep/settings/pages).
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Select branch **main** and folder **/docs**.
+4. Click **Save**.
 
-1. Open the repository's **Actions** tab.
-2. Select **Deploy NCA-AMAD to GitHub Pages**.
-3. Click **Run workflow**, select the `main` branch, and run it.
-4. When the workflow completes successfully, open the published site:
+GitHub Pages will publish `docs/index.html` as the home page, with links to the interactive quiz and PDF study guide. Future changes pushed to `docs/` on `main` will be published automatically.
 
-   `https://owoeye-babatunde.github.io/NVIDIA-cert-prep/`
+The expected project-site address is:
 
-The workflow is also configured to deploy future changes to `docs/` when they are pushed to `main`.
+`https://owoeye-babatunde.github.io/NVIDIA-cert-prep/`
 
-The repository is public and the published website is publicly accessible. Do not place private or sensitive files in the `docs/` folder.
+The repository and website are public. Do not place private or sensitive files in `docs/`.
 
 ## NCA-AMAD preparation pack
 
